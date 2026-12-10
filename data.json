@@ -1,10 +1,10 @@
 {"staff":[
-{"id":"ZMG-001","cat":"admin","name":"Admin","gender":"Male","age":40,"user":"admin","pass":"admin123","color":"#f5a623","shift":"09:00–23:00"},
-{"id":"ZMG-002","cat":"manager","name":"Manager","gender":"Male","age":36,"user":"manager","pass":"manager123","color":"#c9b037","shift":"10:00–22:00"},
-{"id":"ZMG-003","cat":"cashier","name":"Cashier","gender":"Female","age":28,"user":"cashier","pass":"cash123","color":"#00c2a8","shift":"10:00–22:00"},
-{"id":"ZMG-004","cat":"waiter","name":"Waiter 1","gender":"Male","age":24,"user":"waiter1","pass":"waiter123","color":"#e63946","shift":"11:00–23:00"},
-{"id":"ZMG-005","cat":"waiter","name":"Waiter 2","gender":"Male","age":26,"user":"waiter2","pass":"waiter123","color":"#2a9df4","shift":"11:00–23:00"},
-{"id":"ZMG-006","cat":"chef","name":"Chef","gender":"Male","age":38,"user":"chef","pass":"chef123","color":"#b36bff","shift":"10:00–23:00"}],
+{"id":"ZMG-001","cat":"admin","name":"Admin","gender":"Male","age":40,"user":"admin","pass":"9999","color":"#f5a623","shift":"09:00–23:00"},
+{"id":"ZMG-002","cat":"manager","name":"Manager","gender":"Male","age":36,"user":"manager","pass":"9999","color":"#c9b037","shift":"10:00–22:00"},
+{"id":"ZMG-003","cat":"cashier","name":"Cashier","gender":"Female","age":28,"user":"cashier","pass":"9999","color":"#00c2a8","shift":"10:00–22:00"},
+{"id":"ZMG-004","cat":"waiter","name":"Waiter 1","gender":"Male","age":24,"user":"waiter1","pass":"9999","color":"#e63946","shift":"11:00–23:00"},
+{"id":"ZMG-005","cat":"waiter","name":"Waiter 2","gender":"Male","age":26,"user":"waiter2","pass":"9999","color":"#2a9df4","shift":"11:00–23:00"},
+{"id":"ZMG-006","cat":"chef","name":"Chef","gender":"Male","age":38,"user":"chef","pass":"9999","color":"#b36bff","shift":"10:00–23:00"}],
 "dishes":[
 {"id":1,"name":"Chicken Mandhi","price":260,"avail":true},
 {"id":2,"name":"Mutton Mandhi","price":380,"avail":true},
